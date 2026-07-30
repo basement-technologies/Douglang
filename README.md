@@ -46,4 +46,4 @@ In the future, I'd like to have support for [Amazon Polly](https://aws.amazon.co
 
 # Contributing
 
-The code is written in Python and is currently a form of spaghetti. It's not al dente, it's actually not even cooked. I'm not sure how the noodles tangled, the scientists at the [Honorable Douglas Academy](https://dougdoug.fandom.com/wiki/Honorable_Douglas_Academy) are still figuring that out. Feel free to submit a PR to improve the structure.
+The code is written in Rust and is currently a form of spaghetti. It's not al dente, it's actually not even cooked. I'm not sure how the noodles tangled, the scientists at the [Honorable Douglas Academy](https://dougdoug.fandom.com/wiki/Honorable_Douglas_Academy) are still figuring that out. Feel free to submit a PR to improve the structure.
